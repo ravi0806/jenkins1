@@ -1,267 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HYPER DRIVE</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NEON MOTORS</title>
+  <link rel="stylesheet" href="style.css">
 
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
-
-<style>
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family:'Orbitron',sans-serif;
-}
-
-body{
-  background:#000;
-  color:#fff;
-  overflow-x:hidden;
-}
-
-/* NAVBAR */
-nav{
-  position:fixed;
-  width:100%;
-  top:0;
-  padding:20px 60px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  z-index:100;
-  background:rgba(0,0,0,0.6);
-  backdrop-filter: blur(8px);
-}
-
-nav h1{
-  font-size:24px;
-  letter-spacing:3px;
-  color:#ff2e63;
-}
-
-nav a{
-  margin-left:30px;
-  text-decoration:none;
-  color:#fff;
-  font-size:14px;
-  transition:.3s;
-}
-
-nav a:hover{
-  color:#ff2e63;
-}
-
-/* HERO */
-.hero{
-  height:100vh;
-  background:
-  linear-gradient(to bottom,rgba(0,0,0,.8),rgba(0,0,0,.2)),
-  url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover fixed;
-  display:flex;
-  align-items:center;
-  padding:0 80px;
-}
-
-.hero-content{
-  animation:slideIn 1.4s ease;
-}
-
-.hero h2{
-  font-size:70px;
-  line-height:1.1;
-  text-transform:uppercase;
-}
-
-.hero span{
-  color:#ff2e63;
-}
-
-.hero p{
-  margin:25px 0;
-  font-size:18px;
-  max-width:600px;
-  opacity:.9;
-}
-
-.hero button{
-  padding:16px 40px;
-  background:#ff2e63;
-  border:none;
-  color:#000;
-  font-size:14px;
-  cursor:pointer;
-  border-radius:40px;
-  letter-spacing:2px;
-  box-shadow:0 0 25px #ff2e63;
-  transition:.3s;
-}
-
-.hero button:hover{
-  transform:scale(1.1);
-}
-
-/* CARS */
-.section{
-  padding:120px 80px;
-}
-
-.section h3{
-  font-size:48px;
-  margin-bottom:60px;
-  text-align:center;
-}
-
-.cars{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-  gap:40px;
-}
-
-.car{
-  background:#111;
-  border-radius:25px;
-  overflow:hidden;
-  position:relative;
-  transition:.4s;
-}
-
-.car:hover{
-  transform:translateY(-15px) scale(1.02);
-  box-shadow:0 40px 60px rgba(255,46,99,.4);
-}
-
-.car img{
-  width:100%;
-  height:230px;
-  object-fit:cover;
-}
-
-.car-info{
-  padding:25px;
-}
-
-.car-info h4{
-  font-size:22px;
-}
-
-.car-info p{
-  font-size:14px;
-  opacity:.7;
-  margin:10px 0;
-}
-
-.price{
-  color:#ff2e63;
-  font-size:18px;
-}
-
-/* STRIP */
-.strip{
-  height:60vh;
-  background:
-  linear-gradient(to right,rgba(0,0,0,.9),rgba(0,0,0,.3)),
-  url("https://images.unsplash.com/photo-1503736334956-4c8f8e92946d") center/cover fixed;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-}
-
-.strip h2{
-  font-size:55px;
-  animation:pulse 2s infinite;
-}
-
-/* FOOTER */
-footer{
-  padding:40px;
-  text-align:center;
-  opacity:.6;
-}
-
-/* ANIMATIONS */
-@keyframes slideIn{
-  from{opacity:0;transform:translateX(-100px);}
-  to{opacity:1;transform:translateX(0);}
-}
-
-@keyframes pulse{
-  0%{transform:scale(1);}
-  50%{transform:scale(1.05);}
-  100%{transform:scale(1);}
-}
-
-/* MOBILE */
-@media(max-width:768px){
-  .hero h2{font-size:42px;}
-  nav{padding:20px;}
-  .section{padding:80px 30px;}
-  .hero{padding:0 30px;}
-}
-</style>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
-<nav>
-  <h1>HYPER DRIVE</h1>
-  <div>
-    <a href="#">HOME</a>
-    <a href="#">CARS</a>
-    <a href="#">ABOUT</a>
-    <a href="#">CONTACT</a>
-  </div>
-</nav>
+<header class="nav">
+  <div class="logo">NEON<span>MOTORS</span></div>
+  <nav>
+    <a href="#">Models</a>
+    <a href="#">Experience</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
 
 <section class="hero">
-  <div class="hero-content">
-    <h2>FEEL THE<br><span>HORSEPOWER</span></h2>
-    <p>High-performance machines crafted for speed addicts and luxury lovers.</p>
-    <button>EXPLORE CARS</button>
+  <div class="hero-text">
+    <h1>DRIVE<br><span>THE FUTURE</span></h1>
+    <p>Electric. Aggressive. Designed for tomorrow.</p>
+    <button>Discover Cars</button>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Car">
   </div>
 </section>
 
-<section class="section">
-  <h3>🔥 SUPER CARS</h3>
+<section class="models">
+  <h2>Featured Models</h2>
 
-  <div class="cars">
-    <div class="car">
+  <div class="model-grid">
+    <div class="model-card">
       <img src="https://images.unsplash.com/photo-1549924231-f129b911e442">
-      <div class="car-info">
-        <h4>Lamborghini Huracán</h4>
-        <p>V10 beast with insane acceleration.</p>
-        <div class="price">₹3.22 Cr</div>
-      </div>
+      <h3>NEON X1</h3>
+      <span>₹2.1 Cr</span>
     </div>
 
-    <div class="car">
+    <div class="model-card">
       <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a">
-      <div class="car-info">
-        <h4>Ferrari 488 GTB</h4>
-        <p>Italian design meets raw performance.</p>
-        <div class="price">₹3.90 Cr</div>
-      </div>
+      <h3>NEON R8</h3>
+      <span>₹3.6 Cr</span>
     </div>
 
-    <div class="car">
+    <div class="model-card">
       <img src="https://images.unsplash.com/photo-1511910849309-0dffb8785146">
-      <div class="car-info">
-        <h4>McLaren 720S</h4>
-        <p>Extreme aerodynamics and speed.</p>
-        <div class="price">₹4.65 Cr</div>
-      </div>
+      <h3>NEON GT</h3>
+      <span>₹4.2 Cr</span>
     </div>
   </div>
-</section>
-
-<section class="strip">
-  <h2>BUILT FOR SPEED ⚡</h2>
 </section>
 
 <footer>
-  © 2026 Hyper Drive Motors
+  © 2026 NEON MOTORS
 </footer>
 
 </body>

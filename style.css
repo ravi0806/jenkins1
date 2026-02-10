@@ -1,0 +1,181 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter', sans-serif;
+}
+
+body{
+  background:#0b0b0e;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* NAV */
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:30px 80px;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:800;
+}
+
+.logo span{
+  color:#00f5ff;
+}
+
+.nav a{
+  margin-left:35px;
+  text-decoration:none;
+  color:#fff;
+  font-size:14px;
+  opacity:.8;
+}
+
+.nav a:hover{
+  opacity:1;
+}
+
+/* HERO */
+.hero{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  min-height:100vh;
+  padding:0 80px;
+  align-items:center;
+}
+
+.hero-text{
+  animation:textReveal 1.4s ease forwards;
+}
+
+.hero-text h1{
+  font-size:72px;
+  line-height:1;
+}
+
+.hero-text span{
+  color:#00f5ff;
+}
+
+.hero-text p{
+  margin:30px 0;
+  font-size:18px;
+  opacity:.8;
+}
+
+.hero-text button{
+  padding:16px 42px;
+  background:none;
+  border:2px solid #00f5ff;
+  color:#00f5ff;
+  font-size:14px;
+  cursor:pointer;
+  transition:.4s;
+}
+
+.hero-text button:hover{
+  background:#00f5ff;
+  color:#000;
+}
+
+/* IMAGE ANIMATION */
+.hero-image{
+  overflow:hidden;
+}
+
+.hero-image img{
+  width:100%;
+  animation:imageReveal 1.8s ease forwards;
+  clip-path: inset(0 100% 0 0);
+}
+
+/* MODELS */
+.models{
+  padding:120px 80px;
+}
+
+.models h2{
+  font-size:46px;
+  margin-bottom:60px;
+}
+
+.model-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:40px;
+}
+
+.model-card{
+  background:#121218;
+  border-radius:20px;
+  padding:20px;
+  transition:.4s;
+}
+
+.model-card img{
+  width:100%;
+  border-radius:15px;
+  margin-bottom:20px;
+}
+
+.model-card:hover{
+  transform:translateY(-12px);
+}
+
+.model-card h3{
+  font-size:20px;
+}
+
+.model-card span{
+  color:#00f5ff;
+}
+
+/* FOOTER */
+footer{
+  padding:40px;
+  text-align:center;
+  opacity:.6;
+}
+
+/* ANIMATIONS */
+@keyframes imageReveal{
+  to{
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes textReveal{
+  from{
+    opacity:0;
+    transform:translateX(-60px);
+  }
+  to{
+    opacity:1;
+    transform:translateX(0);
+  }
+}
+
+/* MOBILE */
+@media(max-width:900px){
+  .hero{
+    grid-template-columns:1fr;
+    padding:0 30px;
+  }
+
+  .nav{
+    padding:30px;
+  }
+
+  .hero-text h1{
+    font-size:48px;
+  }
+
+  .models{
+    padding:80px 30px;
+  }
+}
